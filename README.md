@@ -1,18 +1,21 @@
-# MD Ahnaf Tahmid — Premium Portfolio
+# MD Ahnaf Tahmid — Cinematic Portfolio
 
-A responsive, dark cinematic portfolio starter.
+A responsive, dark cinematic portfolio built with HTML, CSS and vanilla JavaScript.
 
-## Preview locally
-Open `index.html` in a browser.
+## Files
+- `index.html` — page structure and content
+- `style.css` — responsive layout, effects and animation
+- `script.js` — navigation, reveal effects and portrait interaction
+- `profile.png` — the supplied black-and-white suit portrait
 
 ## Publish with GitHub Pages
-1. Create a new public GitHub repository (for example `ahnaf-portfolio`).
-2. Upload the contents of this folder (not the outer ZIP folder).
-3. Open repository Settings → Pages.
-4. Under Build and deployment, choose Deploy from a branch → `main` → `/ (root)` → Save.
-5. Wait for the Pages URL to appear.
+1. Upload the contents of this folder to the **root** of your repository.
+2. Keep `profile.png` in the repository root beside `index.html`.
+3. In GitHub, open **Settings → Pages**.
+4. Choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
+5. Wait for GitHub Pages to finish deployment, then refresh your site.
 
-## Personal details to confirm
-- Email and GitHub are prefilled from details previously provided.
-- Facebook link is a generic placeholder and should be replaced with your exact profile URL.
-- Project cards describe the DreamVerse concept and this portfolio; add links/screenshots when ready.
+## Customize
+Edit the text and links in `index.html`. Replace `profile.png` if you want to change the portrait.
+
+No professional employment or client projects are claimed; the work section identifies personal projects only.
